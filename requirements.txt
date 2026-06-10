@@ -1,0 +1,26 @@
+# Data
+pandas
+numpy
+pyarrow
+
+# Machine Learning
+scikit-learn
+joblib
+
+# Finance / data ingestion
+yfinance
+requests
+
+# Dashboard
+streamlit
+plotly
+
+# Visualisation
+matplotlib
+
+# Config / serialization
+pyyaml
+openpyxl
+
+# Testing
+pytest

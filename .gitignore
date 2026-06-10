@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual env
+.venv/
+
+# Caches / testy
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# VS Code
+.vscode/
+
+# Env
+.env
+
+# Build / package
+*.egg-info/
+dist/
+build/
+
+# Claude Code
+.claude/
+
+# Projekt
+data/
+!data/raw/prices.parquet
+!data/processed/sentiment_data.parquet
+results/
+!results/best_model.joblib
+teoria/
+
+# Pliki tymczasowe
+test.txt
+marketaux_backfill_summary_monthly.csv
+samples/

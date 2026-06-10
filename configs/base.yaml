@@ -1,0 +1,37 @@
+dates:
+  start: "2018-01-01"
+  end: "2025-05-31"
+
+data:
+  source: "yfinance"
+
+universe:
+
+  us:
+    - AAPL
+    - AMD
+    - AMZN
+    - AVGO
+    - COST
+    - GOOGL
+    - JPM
+    - KO
+    - LLY
+    - MSFT
+    - META
+    - NFLX
+    - NVDA
+    - QCOM
+    - TSLA
+    - TSM
+    - UNH
+    - WMT
+    - XOM
+    - V
+    - JNJ
+    - CAT
+    - GS
+    - ORCL
+    - NKE
+
+
