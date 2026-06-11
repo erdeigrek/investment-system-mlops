@@ -1,8 +1,12 @@
+import sys
 import streamlit as st
 import pandas as pd
 import numpy as np
 import joblib
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src"))
+
 from investment_system.pipelines.make_dataset import make_dataset_from_parquet
 from investment_system.strategies.ml_strategy import rebalance_day
 
