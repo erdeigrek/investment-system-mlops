@@ -1,6 +1,6 @@
 import pandas as pd
 import numpy as np
-from investment_system.features.price_features import sort_data
+from ids.features.price_features import sort_data
 
 
 def make_log_return_target(

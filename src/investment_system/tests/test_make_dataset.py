@@ -1,8 +1,7 @@
 import pandas as pd
 import numpy as np
-import investment_system.pipelines.make_dataset as md
-from investment_system.features.price_features import sort_data
-from pathlib import Path
+import ids.data.dataset as md
+from ids.features.price_features import sort_data
 
 HORIZON = 1
 ROLLING_WINDOWS = (1,)

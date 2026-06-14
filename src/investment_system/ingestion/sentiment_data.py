@@ -1,6 +1,6 @@
 import pandas as pd
 from pathlib import Path
-from investment_system.features.nlp_sentiment import add_nlp_sentiment_score, _models
+from ids.features.nlp_sentiment import add_nlp_sentiment_score, _models
 
 
 def load_news(path: Path) -> pd.DataFrame:

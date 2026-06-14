@@ -1,6 +1,6 @@
 import numpy as np
 import pandas as pd
-from investment_system.strategies.ml_strategy import (
+from ids.models.strategy import (
     rebalance_day,
     add_weight_hold,
     add_signal_hold,

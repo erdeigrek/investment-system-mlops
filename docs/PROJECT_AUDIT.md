@@ -42,6 +42,8 @@ Investment_System-MLOPS/
 ├── docs/
 |   |__ PROJECT_AUDIT.md
 ├── results/
+|   ├── backtests/
+|   ├── grid_search/
 │   └── best_model.joblib
 ├── scripts/
 │   ├── compare_ml_baseline.py
@@ -543,3 +545,19 @@ After this refactor, the strongest story will be:
 > I started with a research ML/Streamlit project and refactored it into a deployable decision-support platform. I separated data processing, feature engineering, inference, backtesting, API, and dashboard layers. Then I containerized the system, added tests/CI, and later added prediction logging and experiment tracking.
 
 That is much stronger than only saying: "I built a Streamlit app with a model." 
+
+## Refactor progress
+
+Completed:
+- created the new `src/ids/` package namespace
+- moved core modules into `ids.data`, `ids.features`, `ids.models`, `ids.backtesting`, and `ids.config`
+- fixed package discovery in `pyproject.toml`
+- added `scripts/smoke_imports.py`
+- verified core imports with smoke test
+- verified current test suite: 17 passed, 3 warnings
+
+Verification commands:
+
+```powershell
+python scripts\smoke_imports.py
+pytest

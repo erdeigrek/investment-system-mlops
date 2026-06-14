@@ -1,7 +1,7 @@
 import pandas as pd
 import numpy as np
 import pytest
-from investment_system.features.nlp_sentiment import measure_article_score
+from ids.features.nlp_sentiment import measure_article_score
 
 
 def test_measure_article_score():

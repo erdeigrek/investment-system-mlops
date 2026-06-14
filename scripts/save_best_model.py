@@ -14,10 +14,8 @@ if str(SRC) not in sys.path:
 sentiment_path = ROOT / "data" / "processed" / "sentiment_data.parquet"
 
 
-from investment_system.pipelines.make_dataset import make_dataset
-from investment_system.targets.make_log_return_target import (
-    make_log_return_target,
-)
+from ids.data.dataset import make_dataset
+from ids.models.targets import make_log_return_target
 
 sys.path.insert(0, str(ROOT / "scripts"))
 from compare_ml_baseline import build_feature_cols

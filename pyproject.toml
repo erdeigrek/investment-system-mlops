@@ -7,10 +7,19 @@ name = "investment-system"
 version = "0.1.0"
 description = "Investment Decision Support System"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "joblib",
+    "pyarrow",
+    "pyyaml",
+    "yfinance",
+]
 
 [tool.setuptools]
 package-dir = {"" = "src"}
 
 [tool.setuptools.packages.find]
 where = ["src"]
+include = ["ids*"]

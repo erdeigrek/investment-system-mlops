@@ -90,3 +90,11 @@ pytest src/investment_system/tests/ -v
 - Testy ablacyjne: z/bez sentymentu NLP
 - Grid search po trybach cech i targetu
 - Benchmark: strategia momentum (baseline)
+
+
+
+## Current refactor status
+
+This repository is being refactored from a research/BSc project into a modular ML/Data Engineering portfolio project.
+
+Current package namespace:

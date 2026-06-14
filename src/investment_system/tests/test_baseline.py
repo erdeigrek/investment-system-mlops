@@ -1,7 +1,7 @@
 import pandas as pd
 import numpy as np
-from investment_system.strategies.baseline import run_baseline_strategy
-from investment_system.pipelines.make_dataset import make_dataset
+from ids.backtesting.engine import run_baseline_strategy
+from ids.data.dataset import make_dataset
 from pathlib import Path
 
 HOLDING = 20

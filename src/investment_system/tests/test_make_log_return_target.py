@@ -1,6 +1,6 @@
 import numpy as np
 import pandas as pd
-from investment_system.targets.make_log_return_target import make_log_return_target
+from ids.models.targets import make_log_return_target
 
 
 def test_make_log_return_target_happy_path():
