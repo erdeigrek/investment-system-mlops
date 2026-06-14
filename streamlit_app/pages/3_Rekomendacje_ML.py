@@ -7,8 +7,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src"))
 
-from investment_system.pipelines.make_dataset import make_dataset_from_parquet
-from investment_system.strategies.ml_strategy import rebalance_day
+from ids.data.dataset import make_dataset_from_parquet
+from ids.models.strategy import rebalance_day
 
 ROOT = Path(__file__).resolve().parents[2]
 HOLDING_PERIOD = 20

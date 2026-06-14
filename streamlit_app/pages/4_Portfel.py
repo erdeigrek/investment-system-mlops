@@ -2,12 +2,13 @@ import sys
 import streamlit as st
 import pandas as pd
 from pathlib import Path
+
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src"))
 
-from investment_system.pipelines.make_dataset import make_dataset_from_parquet
+from ids.data.dataset import make_dataset_from_parquet
 import joblib
-from investment_system.strategies.ml_strategy import run_ml_strategy
-from backtests.portfolio_backtest import run_portfolio_backtest
+from ids.models.strategy import run_ml_strategy
+from ids.backtesting.portfolio_backtest import run_portfolio_backtest
 import plotly.graph_objects as go
 
 ROOT = Path(__file__).resolve().parents[2]
